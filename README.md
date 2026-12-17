@@ -32,7 +32,3 @@ Projet réalisé en équipe, dans le cadre d'un projet de développement en mét
 
 - HTML, CSS, JavaScript
 - python,django,docker,msql
-
-## Remarque
-
-Projet réalisé dans un cadre scolaire. [Vérifie que le nom et la marque n'imitent pas Amazon avant de publier : la FAQ d'origine utilise des références à Amazon.]
